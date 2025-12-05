@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administración - IGA Repuestos</title>
+  <link rel="stylesheet" href="admin.css">
+  <script defer src="admin.js"></script>
+</head>
+<body>
+  <div class="admin-container">
+    <header class="admin-header">
+      <h1>Panel de Administración</h1>
+      <div class="header-buttons">
+        <a href="index.html" class="btn-volver">Volver a la tienda</a>
+        <button id="logoutBtn" class="logout">Cerrar sesión</button>
+      </div>
+    </header>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Buscar repuesto por nombre o marca...">
+      <button id="searchBtn">🔍 Buscar</button>
+    </div>
+
+    <div id="searchResult" class="search-result"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IGA | Venta de Repuestos Estacionarios</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- 🔸 Encabezado principal -->
+  <header>
+    <div class="logo-container">
+      <img src="/IMG/logo.jpeg" alt="Logo IGA" />
+      <h1>IGA<span>Venta de Repuestos Estacionarios</span></h1>
+    </div>
+    <nav>
+      <a href="carrito.html" id="verCarrito">🛒 Carrito (<span id="contador">0</span>)</a>
+      <a href="login.html" id="btnAjustes" class="ajustes-btn">⚙️</a>
+    </nav>
+  </header>
+
+  <!-- 🔸 Sección Información -->
+  <section id="info" class="info">
+    <h2>Quiénes Somos</h2>
+    <p>Somos una empresa dedicada a la venta de repuestos para motores estacionarios de. Ofrecemos
+      calidad y confianza a nuestros clientes.</p>
+
+    <h2>Misión</h2>
+    <p>Brindar soluciones confiables en repuestos de motores, ofreciendo calidad, buen precio y servicio al cliente.</p>
+
+    <h2>Visión</h2>
+    <p>Ser líderes en la distribución de repuestos de motores estacionarios a nivel regional.</p>
+  </section>
+
+  <!-- 🔸 Sección Productos -->
+  <section id="productos" class="productos">
+    <h2>NUESTROS REPUESTOS</h2>
+
+    <!-- 🔹 Barra de búsqueda -->
+    <div class="busqueda">
+      <input type="text" id="search" placeholder="Buscar producto..." />
+      <button id="btnBuscar">Buscar</button>
+    </div>
+
+    <div id="mensaje-busqueda" class="mensaje"></div>
+
+    <!-- 🔹 Productos Honda -->
+    <div class="marca">
+      <h3>REPUESTOS HONDA</h3>
+      <div class="items">
+        <div class="item" data-nombre="AMORTIGUADOR DE TANQUE" data-descripcion="AMORTIGUADOR DE TANQUE"
+          data-imagen="IMG/Honda/AMORTIGUADOR_DE_TANQUE.png">
+          <img src="IMG/Honda/AMORTIGUADOR_DE_TANQUE.png" alt="AMORTIGUADOR DE TANQUE" />
+          <p>AMORTIGUADOR DE TANQUE</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ARRANCADOR HONDA" data-descripcion="ARRANCADOR HONDA"
+          data-imagen="IMG/Honda/ARRANCADOR.jpg">
+          <img src="IMG/Honda/ARRANCADOR.jpg" alt="ARRANCADOR HONDA" />
+          <p>ARRANCADOR HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito 🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BOBINA HONDA" data-descripcion="BOBINA HONDA" data-imagen="IMG/Honda/BOBINA.jpg">
+          <img src="IMG/Honda/BOBINA.jpg" alt="BOBINA HONDA" />
+          <p>BOBINA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BRINDA DE ADMISION HONDA" data-descripcion="BRINDA DE ADMISION HONDA"
+          data-imagen="IMG/Honda/BRINDA_DE_ADMISION.jpg">
+          <img src="IMG/Honda/BRINDA_DE_ADMISION.jpg" alt="BRINDA DE ADMISION HONDA" />
+          <p>BRINDA DE ADMISION GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CARBURADOR HONDA" data-descripcion="CARBURADOR HONDA"
+          data-imagen="IMG/Honda/CARBURADOR.jpg">
+          <img src="IMG/Honda/CARBURADOR.jpg" alt="CARBURADOR HONDA" />
+          <p>CARBURADOR GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+
+        <div class="item" data-nombre="CIGUEÑAL HONDA" data-descripcion="CIGUEÑAL HONDA"
+          data-imagen="/IMG/Honda/CIGÜEÑAL.jpg">
+          <img src="/IMG/Honda/CIGÜEÑAL.jpg" alt="CIGUEÑAL HONDA" />
+          <p>CIGÜEÑAL GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CILINDRO HONDA" data-descripcion="CILINDRO HONDA"
+          data-imagen="/IMG/Honda/CILINDRO.jpg">
+          <img src="/IMG/Honda/CILINDRO.jpg" alt="CILINDRO HONDA" />
+          <p>CILINDRO GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CLUTCH HONDA" data-descripcion="CLUTCH HONDA"
+          data-imagen="/IMG/Honda/CLUTCH.jpg">
+          <img src="/IMG/Honda/CLUTCH.jpg" alt="CLUTCH HONDA" />
+          <p>CLUTCH DE HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="EMPAQUE DE ESCAPE HONDA" data-descripcion="EMPAQUE DE ESCAPE HONDA"
+          data-imagen="/IMG/Honda/EMPAQUE_DE_ESCAPE.jpg">
+          <img src="/IMG/Honda/EMPAQUE_DE_ESCAPE.jpg" alt="EMPAQUE DE ESCAPE HONDA" />
+          <p>EMPAQUE DE ESCAPE HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="EMPAQUE DE CARBURADOR HONDA" data-descripcion="EMPAQUE DE CARBURADOR HONDA"
+          data-imagen="/IMG/Honda/EMPAQUE_DE_CARBURADOR.jpg">
+          <img src="/IMG/Honda/EMPAQUE_DE_CARBURADOR.jpg" alt="EMPAQUE DE CARBURADOR HONDA" />
+          <p>EMPAQUE DE CARBURADOR HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ESCAPE HONDA" data-descripcion="ESCAPE HONDA"
+          data-imagen="/IMG/Honda/ESACAPE.jpg">
+          <img src="/IMG/Honda/ESACAPE.jpg" alt="ESCAPE HONDA" />
+          <p>ESCAPE HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="FAJA HONDA" data-descripcion="FAJA HONDA" data-imagen="/IMG/Honda/FAJA.jpg">
+          <img src="/IMG/Honda/FAJA.jpg" alt="FAJA HONDA" />
+          <p>FAJA HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="FILTRO DE AIRE HONDA" data-descripcion="FILTRO DE AIRE HONDA"
+          data-imagen="/IMG/Honda/FILTRO_DE_AIRE.jpg">
+          <img src="/IMG/Honda/FILTRO_DE_AIRE.jpg" alt="FILTRO DE AIRE HONDA" />
+          <p>FILTRO DE AIRE HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="GUIAS DE VALVULAS HONDA" data-descripcion="GUIAS DE VALVULAS HONDA"
+          data-imagen="/IMG/Honda/GUIA_DE_VALVULAS.jpg">
+          <img src="/IMG/Honda/GUIA_DE_VALVULAS.jpg" alt="GUIAS DE VALVULAS HONDA" />
+          <p>GUIAS DE VALVULAS HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="KIT DE SELLOS HONDA" data-descripcion="KIT DE SELLOS HONDA"
+          data-imagen="/IMG/Honda/KIT_DE_SELLOS.jpg">
+          <img src="/IMG/Honda/KIT_DE_SELLOS.jpg" alt="KIT DE SELLOS HONDA" />
+          <p>KIT DE SELLOS HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="KIT DE VALVULAS HONDA GX160" data-descripcion="KIT DE VALVULAS HONDA GX160"
+          data-imagen="/IMG/Honda/KIT_VALVULAS.jpg">
+          <img src="/IMG/Honda/KIT_VALVULAS.jpg" alt="KIT DE VALVULAS HONDA GX160" />
+          <p>KIT DE VALVULAS HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="KIT DE VALVULAS HONDA GX2535" data-descripcion="KIT DE VALVULAS HONDA GX2535"
+          data-imagen="/IMG/Honda/KIT_VALVULAS.jpg">
+          <img src="/IMG/Honda/KIT_VALVULAS.jpg" alt="KIT DE VALVULAS HONDA GX2535" />
+          <p>KIT DE VALVULAS GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="MANGERA DE ACEITE HONDA" data-descripcion="MANGERA DE ACEITE HONDA"
+          data-imagen="/IMG/Honda/MANGERA_ACEITE.jpg">
+          <img src="/IMG/Honda/MANGERA_ACEITE.jpg" alt="MANGERA DE ACEITE HONDA" />
+          <p>MANGERA DE ACEITE HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="PISTON CON ANILLOS HONDA" data-descripcion="PISTON CON ANILLOS HONDA"
+          data-imagen="/IMG/Honda/PISTON_ANILLOS.jpg">
+          <img src="/IMG/Honda/PISTON_ANILLOS.jpg" alt="PISTON CON ANILLOS HONDA" />
+          <p>PISTON CON ANILLOS HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="POLEA DE TIEMPO HONDA" data-descripcion="POLEA DE TIEMPO HONDA"
+          data-imagen="/IMG/Honda/POLEA.jpg">
+          <img src="/IMG/Honda/POLEA.jpg" alt="POLEA DE TIEMPO HONDA" />
+          <p>POLEA DE TIEMPO HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="PROTECTOR DE ESCAPE HONDA" data-descripcion="PROTECTOR DE ESCAPE HONDA"
+          data-imagen="/IMG/Honda/PROTECTOR_ESCAPE.jpg">
+          <img src="/IMG/Honda/PROTECTOR_ESCAPE.jpg" alt="PROTECTOR DE ESCAPE HONDA" />
+          <p>PROTECTOR DE ESCAPE HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="RESORTES DE VALVULAS HONDA" data-descripcion="RESORTES DE VALVULAS HONDA"
+          data-imagen="/IMG/Honda/RESORTES_VALVULAS.jpg">
+          <img src="/IMG/Honda/RESORTES_VALVULAS.jpg" alt="RESORTES DE VALVULAS HONDA" />
+          <p>RESORTES DE VALVULAS HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TANQUE HONDA" data-descripcion="TANQUE HONDA"
+          data-imagen="/IMG/Honda/TANQUE.jpg">
+          <img src="/IMG/Honda/TANQUE.jpg" alt="TANQUE HONDA" />
+          <p>TANQUE HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TAPA Y BASE DE FILTRO DE AIRE HONDA"
+          data-descripcion="TAPA Y BASE DE FILTRO DE AIRE HONDA" data-imagen="/IMG/Honda/TAPA_BASE_FILTRO.jpg">
+          <img src="/IMG/Honda/TAPA_BASE_FILTRO.jpg" alt="TAPA Y BASE DE FILTRO DE AIRE HONDA" />
+          <p>TAPA Y BASE DE FILTRO DE AIRE HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BALANCINES HONDA" data-descripcion="BALANCINES HONDA"
+          data-imagen="/IMG/Honda/BALANCINES.jpg">
+          <img src="/IMG/Honda/BALANCINES.jpg" alt="BALANCINES HONDA" />
+          <p>BALANCINES HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VARILLA DE ACEITE HONDA" data-descripcion="VARILLA DE ACEITE HONDA"
+          data-imagen="/IMG/Honda/VARILLA_ACEITE.jpg">
+          <img src="/IMG/Honda/VARILLA_ACEITE.jpg" alt="VARILLA DE ACEITE HONDA" />
+          <p>VARILLA DE ACEITE HONDA GX2535</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <!-- REVISION COMPLETA TODO DE ARRIBA  -->
+
+        <div class="item" data-nombre="ANILLOS DELGADOS HONDA GX390" data-descripcion="ANILLOS DELGADOS HONDA GX390"
+          data-imagen="/IMG/Honda/ANILLOS_DELGADOS.jpg">
+          <img src="/IMG/Honda/ANILLOS_DELGADOS.jpg" alt="ANILLOS DELGADOS HONDA GX390" />
+          <p>ANILLOS DELGADOS HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+
+        <div class="item" data-nombre="ACCESORIOS DE CULATA HONDA" data-descripcion="ACCESORIOS DE CULATA HONDA "
+          data-imagen="/IMG/Honda/ACESORIO_CULATA.jpg">
+          <img src="/IMG/Honda/ACESORIO_CULATA.jpg" alt="ACCESORIOS DE CULATA HONDA " />
+          <p>ACCESORIOS DE CULATA HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ANILLOS DELGADOS HONDA GX160" data-descripcion="ANILLOS DELGADOS HONDA GX160"
+          data-imagen="/IMG/Honda/ANILLOS_DELGADOS.jpg">
+          <img src="/IMG/Honda/ANILLOS_DELGADOS.jpg" alt="ANILLOS DELGADOS HONDA GX160" />
+          <p>ANILLOS DELGADOS HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ARBOL DE LEVAS HONDA GX160" data-descripcion="ARBOL DE LEVAS HONDA GX160"
+          data-imagen="/IMG/Honda/ARBOL_LEVAS.jpg">
+          <img src="/IMG/Honda/ARBOL_LEVAS.jpg" alt="ARBOL DE LEVAS HONDA GX160" />
+          <p>ARBOL DE LEVAS HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ARBOL DE LEVAS HONDA GX390" data-descripcion="ARBOL DE LEVAS HONDA GX390"
+          data-imagen="/IMG/Honda/ARBOL_LEVAS.jpg">
+          <img src="/IMG/Honda/ARBOL_LEVAS.jpg" alt="ARBOL DE LEVAS HONDA GX390" />
+          <p>ARBOL DE LEVAS HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ARRANCADOR DE POLEA BLANCO HONDA GX390"
+          data-descripcion="ARRANCADOR DE POLEA BLANCO HONDA GX390" data-imagen="/IMG/Honda/ARRANCADOR_BLANCO.jpg">
+          <img src="/IMG/Honda/ARRANCADOR_BLANCO.jpg" alt="ARRANCADOR DE POLEA BLANCO HONDA GX390" />
+          <p>ARRANCADOR DE POLEA BLANCO HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ARRANCADOR DE POLEA BLANCO HONDA"
+          data-descripcion="ARRANCADOR DE POLEA BLANCO HONDA" data-imagen="/IMG/Honda/ARRANCADOR_BLANCO.jpg">
+          <img src="/IMG/Honda/ARRANCADOR_BLANCO.jpg" alt="ARRANCADOR DE POLEA BLANCO HONDA" />
+          <p>ARRANCADOR DE POLEA BLANCO HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ARRANCADOR DE POLEA NEGRO HONDA GX160"
+          data-descripcion="ARRANCADOR DE POLEA NEGRO HONDA GX160" data-imagen="/IMG/Honda/ARRANCADOR_NEGRO.jpg">
+          <img src="/IMG/Honda/ARRANCADOR_NEGRO.jpg" alt="ARRANCADOR DE POLEA NEGRO HONDA GX160" />
+          <p>ARRANCADOR DE POLEA NEGRO HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BASE DE ACELERADOR HONDA" data-descripcion="BASE DE ACELERADOR HONDA"
+          data-imagen="/IMG/Honda/BASE_ACELERADOR.jpg">
+          <img src="/IMG/Honda/BASE_ACELERADOR.jpg" alt="BASE DE ACELERADOR HONDA" />
+          <p>BASE DE ACELERADOR HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BASE DE FILTRO DE AIRE HONDA GX160"
+          data-descripcion="BASE DE FILTRO DE AIRE HONDA GX160" data-imagen="/IMG/Honda/BASEA_FILTRO_AIRE.jpg">
+          <img src="/IMG/Honda/BASEA_FILTRO_AIRE.jpg" alt="BASE DE FILTRO DE AIRE HONDA GX160" />
+          <p>BASE DE FILTRO DE AIRE HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BASE DE FILTRO DE AIRE HONDA GX390"
+          data-descripcion="BASE DE FILTRO DE AIRE HONDA GX390" data-imagen="/IMG/Honda/BASEA_FILTRO_AIRE.jpg">
+          <img src="/IMG/Honda/BASEA_FILTRO_AIRE.jpg" alt="BASE DE FILTRO DE AIRE HONDA GX390" />
+          <p>BASE DE FILTRO DE AIRE HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BOBINA DE ENCENDIDO HONDA GX390"
+          data-descripcion="BOBINA DE ENCENDIDO HONDA GX390" data-imagen="/IMG/Honda/BOBINA_HONDA.jpg">
+          <img src="/IMG/Honda/BOBINA_HONDA.jpg" alt="BOBINA DE ENCENDIDO HONDA GX390" />
+          <p>BOBINA DE ENCENDIDO HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BOBINA DE ENCENDIDO HONDA GX160"
+          data-descripcion="BOBINA DE ENCENDIDO HONDA GX160" data-imagen="/IMG/Honda/BOBINA_HONDA.jpg">
+          <img src="/IMG/Honda/BOBINA_HONDA.jpg" alt="BOBINA DE ENCENDIDO HONDA GX160" />
+          <p>BOBINA DE ENCENDIDO HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BRIDA HONDA" data-descripcion="BRIDA HONDA" data-imagen="/IMG/Honda/BRIDA.jpg">
+          <img src="/IMG/Honda/BRIDA.jpg" alt="BRIDA HONDA" />
+          <p>BRIDA HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BUJIA HONDA" data-descripcion="BUJIA HONDA" data-imagen="/IMG/Honda/BUJIA.jpg">
+          <img src="/IMG/Honda/BUJIA.jpg" alt="BUJIA HONDA" />
+          <p>BUJIA HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CAUCHO DE BUJIA HONDA" data-descripcion="CAUCHO DE BUJIA HONDA"
+          data-imagen="/IMG/Honda/CAUCHO_BUJIA.jpg">
+          <img src="/IMG/Honda/CAUCHO_BUJIA.jpg" alt="CAUCHO DE BUJIA HONDA" />
+          <p>CAUCHO DE BUJIA HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CARBURADOR HONDA GX160" data-descripcion="CARBURADOR HONDA GX160"
+          data-imagen="/IMG/Honda/CARBURADOR_HONDA.jpg">
+          <img src="/IMG/Honda/CARBURADOR_HONDA.jpg" alt="CARBURADOR HONDA GX160" />
+          <p>CARBURADOR HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CIGUEÑAL HONDA GX160" data-descripcion="CIGUEÑAL HONDA GX160"
+          data-imagen="/IMG/Honda/CIGUEÑAL.jpg">
+          <img src="/IMG/Honda/CIGUEÑAL.jpg" alt="CIGUEÑAL HONDA GX160" />
+          <p>CIGUEÑAL HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+
+        <div class="item" data-nombre="CIGUEÑAL HONDA GX390" data-descripcion="CIGUEÑAL HONDA GX390"
+          data-imagen="/IMG/Honda/CIGUEÑAL.jpg">
+          <img src="/IMG/Honda/CIGUEÑAL.jpg" alt="CIGUEÑAL HONDA GX390" />
+          <p>CIGUEÑAL HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CULATA COMPLETA HONDA" data-descripcion="CULATA COMPLETA HONDA"
+          data-imagen="/IMG/Honda/CULATA.jpg">
+          <img src="/IMG/Honda/CULATA.jpg" alt="CULATA COMPLETA HONDA" />
+          <p>CULATA COMPLETA HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ENPUÑADURA DE START HONDA" data-descripcion="ENPUÑADURA DE START HONDA"
+          data-imagen="/IMG/Honda/ENPUÑADURA_STAR.jpg">
+          <img src="/IMG/Honda/ENPUÑADURA_STAR.jpg" alt="ENPUÑADURA DE START HONDA" />
+          <p>ENPUÑADURA DE START HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ESCAPE HONDA GX160" data-descripcion="ESCAPE HONDA GX160"
+          data-imagen="/IMG/Honda/ESACAPE.jpg">
+          <img src="/IMG/Honda/ESACAPE.jpg" alt="ESCAPE HONDA GX160" />
+          <p>ENPUÑADURA DE START HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="FILTRO DE AIRE HONDA GX160" data-descripcion="FILTRO DE AIRE HONDA GX160"
+          data-imagen="/IMG/Honda/FILTRO_AIRE.jpg">
+          <img src="/IMG/Honda/FILTRO_AIRE.jpg" alt="FILTRO DE AIRE HONDA GX160" />
+          <p>FILTRO DE AIRE HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="FILTRO DE AIRE HONDA GX390" data-descripcion="FILTRO DE AIRE HONDA GX390"
+          data-imagen="/IMG/Honda/FILTRO_AIRE.jpg">
+          <img src="/IMG/Honda/FILTRO_AIRE.jpg" alt="FILTRO DE AIRE HONDA GX390" />
+          <p>FILTRO DE AIRE HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <!-- REVISION COMPLETA TODO DE ARRIBA  -->
+
+        <div class="item" data-nombre="FILTRO DE AIRE ACHICADORA HONDA"
+          data-descripcion="FILTRO DE AIRE ACHICADORA HONDA" data-imagen="/IMG/Honda/Filtro_aire_achicadora.jpg">
+          <img src="/IMG/Honda/Filtro_aire_achicadora.jpg" alt="FILTRO DE AIRE ACHICADORA HONDA" />
+          <p>FILTRO DE AIRE ACHICADORA HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="GOBERNADOR HONDA GX160" data-descripcion="GOBERNADOR HONDA GX160"
+          data-imagen="/IMG/Honda/GOBERNADOR.jpg">
+          <img src="/IMG/Honda/GOBERNADOR.jpg" alt="GOBERNADOR HONDA GX160" />
+          <p>GOBERNADOR HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="GOBERNADOR HONDA GX390" data-descripcion="GOBERNADOR HONDA GX390"
+          data-imagen="/IMG/Honda/GOBERNADOR.jpg">
+          <img src="/IMG/Honda/GOBERNADOR.jpg" alt="GOBERNADOR HONDA GX390" />
+          <p>GOBERNADOR HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="JUEGOS DE EMPAQUES HONDA GX390" data-descripcion="JUEGOS DE EMPAQUES HONDA GX390"
+          data-imagen="/IMG/Honda/EMPAQUES.jpg">
+          <img src="/IMG/Honda/EMPAQUES.jpg" alt="JUEGOS DE EMPAQUES HONDA GX390" />
+          <p>JUEGOS DE EMPAQUES HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="JUEGOS DE EMPAQUES HONDA GX160" data-descripcion="JUEGOS DE EMPAQUES HONDA GX160"
+          data-imagen="/IMG/Honda/EMPAQUES.jpg">
+          <img src="/IMG/Honda/EMPAQUES.jpg" alt="JUEGOS DE EMPAQUES HONDA GX160" />
+          <p>JUEGOS DE EMPAQUES HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="KIT DE REPARACION HONDA GX160" data-descripcion="KIT DE REPARACION HONDA GX160"
+          data-imagen="/IMG/Honda/KIT_REPARACION.jpg">
+          <img src="/IMG/Honda/KIT_REPARACION.jpg" alt="KIT DE REPARACION HONDA GX160" />
+          <p>KIT DE REPARACION HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="KIT DE REPARACION HONDA GX390" data-descripcion="KIT DE REPARACION HONDA GX390"
+          data-imagen="/IMG/Honda/KIT_REPARACION.jpg">
+          <img src="/IMG/Honda/KIT_REPARACION.jpg" alt="KIT DE REPARACION HONDA GX390" />
+          <p>KIT DE REPARACION HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="RESORTES DE GOBERNADOR HONDA GX390"
+          data-descripcion="RESORTES DE GOBERNADOR HONDA GX390" data-imagen="/IMG/Honda/RESORTES_GOBERNADOR.jpg">
+          <img src="/IMG/Honda/RESORTES_GOBERNADOR.jpg" alt="RESORTES DE GOBERNADOR HONDA GX390" />
+          <p>RESORTES DE GOBERNADOR HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="RESORTES DE GOBERNADOR HONDA GX160"
+          data-descripcion="RESORTES DE GOBERNADOR HONDA GX160" data-imagen="/IMG/Honda/RESORTES_GOBERNADOR.jpg">
+          <img src="/IMG/Honda/RESORTES_GOBERNADOR.jpg" alt="RESORTES DE GOBERNADOR HONDA GX160" />
+          <p>RESORTES DE GOBERNADOR HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="KIT DE SELLOS DE ACEITE BLOCK HONDA"
+          data-descripcion="KIT DE SELLOS DE ACEITE BLOCK HONDA" data-imagen="/IMG/Honda/SELLOS_ACEITE_BLOCK.jpg">
+          <img src="/IMG/Honda/SELLOS_ACEITE_BLOCK.jpg" alt="KIT DE SELLOS DE ACEITE BLOCK HONDA" />
+          <p>KIT DE SELLOS DE ACEITE BLOCK HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="MANGERA DE GASOLINA HONDA" data-descripcion="MANGERA DE GASOLINA HONDA"
+          data-imagen="/IMG/Honda/MANGERA_GASOLINA.jpg">
+          <img src="/IMG/Honda/MANGERA_GASOLINA.jpg" alt="MANGERA DE GASOLINA HONDA" />
+          <p>MANGERA DE GASOLINA HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="PISTON CON ANILLOS STD HONDA GX160"
+          data-descripcion="PISTON CON ANILLOS STD HONDA GX160" data-imagen="/IMG/Honda/PISTON_ANILLOS_STD.jpg">
+          <img src="/IMG/Honda/PISTON_ANILLOS_STD.jpg" alt="PISTON CON ANILLOS STD HONDA GX160" />
+          <p>PISTON CON ANILLOS STD HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="PISTON CON ANILLOS STD HONDA GX390"
+          data-descripcion="PISTON CON ANILLOS STD HONDA GX390" data-imagen="/IMG/Honda/PISTON_ANILLOS_STD.jpg">
+          <img src="/IMG/Honda/PISTON_ANILLOS_STD.jpg" alt="PISTON CON ANILLOS STD HONDA GX390" />
+          <p>PISTON CON ANILLOS STD HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="RESORTE DE RETRACCION HONDA GX390"
+          data-descripcion="RESORTE DE RETRACCION HONDA GX390" data-imagen="/IMG/Honda/RESORTE_RETRACCION.jpg">
+          <img src="/IMG/Honda/RESORTE_RETRACCION.jpg" alt="RESORTE DE RETRACCION HONDA GX390" />
+          <p>RESORTE DE RETRACCION HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="RESORTE DE RETRACCION HONDA GX160"
+          data-descripcion="RESORTE DE RETRACCION HONDA GX160" data-imagen="/IMG/Honda/RESORTE_RETRACCION.jpg">
+          <img src="/IMG/Honda/RESORTE_RETRACCION.jpg" alt="RESORTE DE RETRACCION HONDA GX160" />
+          <p>RESORTE DE RETRACCION HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="SELLOS MECANICOS HONDA" data-descripcion="SELLOS MECANICOS HONDA"
+          data-imagen="/IMG/Honda/SELLOS_MECANICOS.jpg">
+          <img src="/IMG/Honda/SELLOS_MECANICOS.jpg" alt="SELLOS MECANICOS HONDA" />
+          <p>SELLOS MECANICOS HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="SWITCH ON/OFF HONDA" data-descripcion="SWITCH ON/OFF HONDA"
+          data-imagen="/IMG/Honda/SWITCH.jpg">
+          <img src="/IMG/Honda/SWITCH.jpg" alt="SWITCH ON/OFF HONDA" />
+          <p>SWITCH ON/OFF HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TANQUE HONDA GX160" data-descripcion="TANQUE HONDA GX160"
+          data-imagen="/IMG/Honda/TANQUE_HONDA.jpg">
+          <img src="/IMG/Honda/TANQUE_HONDA.jpg" alt="TANQUE HONDA GX160" />
+          <p>TANQUE HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TANQUE HONDA GX390" data-descripcion="TANQUE HONDA GX390"
+          data-imagen="/IMG/Honda/TANQUE_HONDA.jpg">
+          <img src="/IMG/Honda/TANQUE_HONDA.jpg" alt="TANQUE HONDA GX390" />
+          <p>TANQUE HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TAPADERA DE BLOCK" data-descripcion="TAPADERA DE BLOCK"
+          data-imagen="/IMG/Honda/TAPADERA_BLOCK.jpg">
+          <img src="/IMG/Honda/TAPADERA_BLOCK.jpg" alt="TAPADERA DE BLOCK" />
+          <p>TAPADERA DE BLOCK HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TAPADERA DE CULATA HONDA GX390" data-descripcion="TAPADERA DE CULATA HONDA GX390"
+          data-imagen="/IMG/Honda/TAPADERA_CULATA.jpg">
+          <img src="/IMG/Honda/TAPADERA_CULATA.jpg" alt="TAPADERA DE CULATA HONDA GX390" />
+          <p>TAPADERA DE CULATA HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TAPADERA DE CULATA HONDA GX160" data-descripcion="TAPADERA DE CULATA HONDA GX160"
+          data-imagen="/IMG/Honda/TAPADERA_CULATA.jpg">
+          <img src="/IMG/Honda/TAPADERA_CULATA.jpg" alt="TAPADERA DE CULATA HONDA GX160" />
+          <p>TAPADERA DE CULATA HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TAPON DE TANQUE HONDA GX160" data-descripcion="TAPON DE TANQUE HONDA GX160"
+          data-imagen="/IMG/Honda/TAPON_TANQUE.jpg">
+          <img src="/IMG/Honda/TAPON_TANQUE.jpg" alt="TAPON DE TANQUE HONDA GX160" />
+          <p>TAPON DE TANQUE HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TAPON DE TANQUE HONDA GX390" data-descripcion="TAPON DE TANQUE HONDA GX390"
+          data-imagen="/IMG/Honda/TAPON_TANQUE.jpg">
+          <img src="/IMG/Honda/TAPON_TANQUE.jpg" alt="TAPON DE TANQUE HONDA GX390" />
+          <p>TAPON DE TANQUE HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VARILLA DE EMPUJE HONDA GX390" data-descripcion="VARILLA DE EMPUJE HONDA GX390"
+          data-imagen="/IMG/Honda/VARILLAS_ENPUJE.jpg">
+          <img src="/IMG/Honda/VARILLAS_ENPUJE.jpg" alt="VARILLA DE EMPUJE HONDA GX390" />
+          <p>VARILLA DE EMPUJE HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VARILLA DE EMPUJE HONDA GX160" data-descripcion="VARILLA DE EMPUJE HONDA GX160"
+          data-imagen="/IMG/Honda/VARILLAS_ENPUJE.jpg">
+          <img src="/IMG/Honda/VARILLAS_ENPUJE.jpg" alt="VARILLA DE EMPUJE HONDA GX160" />
+          <p>VARILLA DE EMPUJE HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VENTILADOR VOLANTE HONDA GX160" data-descripcion="VENTILADOR VOLANTE HONDA GX160"
+          data-imagen="/IMG/Honda/VENTILADOR_VOLANTE.jpg">
+          <img src="/IMG/Honda/VENTILADOR_VOLANTE.jpg" alt="VENTILADOR VOLANTE HONDA GX160" />
+          <p>VENTILADOR VOLANTE HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VIELA HONDA GX160" data-descripcion="VIELA HONDA GX160"
+          data-imagen="/IMG/Honda/VENTILADOR_VOLANTE.jpg">
+          <img src="/IMG/Honda/VIELA.jpg" alt="VIELA HONDA GX160" />
+          <p>VIELA HONDA GX160</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VIELA HONDA GX390" data-descripcion="VIELA HONDA GX390"
+          data-imagen="/IMG/Honda/VENTILADOR_VOLANTE.jpg">
+          <img src="/IMG/Honda/VIELA.jpg" alt="VIELA HONDA GX390" />
+          <p>VIELA HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <!-- REVISION COMPLETA TODO DE ARRIBA  -->
+
+        <div class="item" data-nombre="BASE DE ACELERADOR HONDA GX390" data-descripcion="BASE DE ACELERADOR HONDA GX390"
+          data-imagen="/IMG/Honda/BASE_ACELERADOR_HONDA.jpg">
+          <img src="/IMG/Honda/BASE_ACELERADOR_HONDA.jpg" alt="BASE DE ACELERADOR HONDA GX390" />
+          <p>BASE DE ACELERADOR HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CARBURADOR HONDA GX390" data-descripcion="CARBURADOR HONDA GX390"
+          data-imagen="/IMG/Honda/CARBURADOR_GX390.jpg">
+          <img src="/IMG/Honda/CARBURADOR_GX390.jpg" alt="CARBURADOR HONDA GX390" />
+          <p>CARBURADOR HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CULATA HONDA GX390" data-descripcion="CULATA HONDA GX390"
+          data-imagen="/IMG/Honda/CULATA_GX390.jpg">
+          <img src="/IMG/Honda/CULATA_GX390.jpg" alt="CULATA HONDA GX390" />
+          <p>CULATA HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ESCAPE HONDA GX390" data-descripcion="ESCAPE HONDA GX390"
+          data-imagen="/IMG/Honda/ESCAPE_GX390.jpg">
+          <img src="/IMG/Honda/ESCAPE_GX390.jpg" alt="ESCAPE HONDA GX390" />
+          <p>ESCAPE HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="SELLO DE BLOCK HONDA GX390" data-descripcion="SELLO DE BLOCK HONDA GX390"
+          data-imagen="/IMG/Honda/SELLO_BLOCK.jpg">
+          <img src="/IMG/Honda/SELLO_BLOCK.jpg" alt="SELLO DE BLOCK HONDA GX390" />
+          <p>SELLO DE BLOCK 35*52*8 HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="SELLO DE BLOCK 8*14*5 HONDA GX390"
+          data-descripcion="SELLO DE BLOCK 8*14*5 HONDA GX390" data-imagen="/IMG/Honda/SELLO_BLOCK_GX390.jpg">
+          <img src="/IMG/Honda/SELLO_BLOCK_GX390.jpg" alt="SELLO DE BLOCK 8*14*5 HONDA GX390" />
+          <p>SELLO DE BLOCK 8*14*5 HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TAPADERA DE BLOCK HONDA GX390" data-descripcion="TAPADERA DE BLOCK HONDA GX390"
+          data-imagen="/IMG/Honda/TAPADERA_BLOCKGX390.jpg">
+          <img src="/IMG/Honda/TAPADERA_BLOCKGX390.jpg" alt="TAPADERA DE BLOCK HONDA GX390" />
+          <p>TAPADERA DE BLOCK HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="REGULADOR DE VOLTAJE HONDA GX390"
+          data-descripcion="REGULADOR DE VOLTAJE HONDA GX390" data-imagen="/IMG/Honda/REGULADOR_VOLTAJE.jpg">
+          <img src="/IMG/Honda/REGULADOR_VOLTAJE.jpg" alt="REGULADOR DE VOLTAJE HONDA GX390" />
+          <p>REGULADOR DE VOLTAJE HONDA GX390</p>
+          <button class="btn-agregar">Agregar a carrito🛒</button>
+        </div>
+
+        <!-- 🔹 ACCSESORIOS  EXTRAS-->
+      </div>
+    </div>
+
+
+    <!-- 🔹 Productos de compresores -->
+    <div class="marca">
+      <h3>REPUESTOS DE COMPRESORES</h3>
+      <div class="items">
+
+        <div class="item" data-nombre="CODO 3/8 X 3/8" data-descripcion="CODO 3/8 X 3/8"
+          data-imagen="IMG/Compresores/CODO.jpg">
+          <img src="IMG/Compresores/CODO.jpg" alt="CODO 3/8 X 3/8" />
+          <p>ACCESORIO DE COMPRESOR CODO 3/8 X 1/2</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CODO 3/8 X 1/2" data-descripcion="CODO 3/8 X 1/2"
+          data-imagen="IMG/Compresores/CODOCODO_3.jpg">
+          <img src="IMG/Compresores/CODOCODO_3.jpg" alt="CODO 3/8 X 1/2" />
+          <p>ACCESORIO DE COMPRESOR CODO 3/8 X 1/2</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VALVULA CHECH 3/8 X 1/2" data-descripcion="VALVULA CHECH 3/8 X 1/2"
+          data-imagen="IMG/Compresores/VALVULA_CHECH.jpg">
+          <img src="IMG/Compresores/VALVULA_CHECH.jpg" alt="VALVULA CHECH 3/8 X 1/2" />
+          <p>ACCESORIO DE COMPRESOR VALVULA CHECH 3/8 X 1/2</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="SELLO VÁLVULA CHECK " data-descripcion="SELLO VÁLVULA CHECK "
+          data-imagen="IMG/Compresores/SELLOS_VALVULAS.jpg">
+          <img src="IMG/Compresores/SELLOS_VALVULAS.jpg" alt="SELLO VÁLVULA CHECK " />
+          <p>ACCESORIO DE COMPRESOR SELLO VÁLVULA CHECK </p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TUBERÍA 10 X 450MM" data-descripcion="TUBERÍA 10 X 450MM"
+          data-imagen="IMG/Compresores/TUBERIA.jpg">
+          <img src="IMG/Compresores/TUBERIA.jpg" alt="TUBERÍA 10 X 450MM" />
+          <p>ACCESORIO DE COMPRESOR TUBERÍA 10 X 450MM</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="SWITCH PALANCA 4 AGUJEROS" data-descripcion="SWITCH PALANCA 4 AGUJEROS"
+          data-imagen="IMG/Compresores/SWITCH4.jpg">
+          <img src="IMG/Compresores/SWITCH4.jpg" alt="SWITCH PALANCA 4 AGUJEROS" />
+          <p>ACCESORIO DE COMPRESOR SWITCH PALANCA 4 AGUJEROS</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="SWITCH BOTÓN 1 SALIDA" data-descripcion="SWITCH BOTÓN 1 SALIDA"
+          data-imagen="IMG/Compresores/SWITCH1.jpg">
+          <img src="IMG/Compresores/SWITCH1.jpg" alt="SWITCH BOTÓN 1 SALIDA" />
+          <p>ACCESORIO DE COMPRESOR SWITCH BOTÓN 1 SALIDA</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="SWITCH BOTÓN 3 SALIDAS" data-descripcion="SWITCH BOTÓN 3 SALIDAS"
+          data-imagen="IMG/Compresores/SWITCH3.jpg">
+          <img src="IMG/Compresores/SWITCH3.jpg" alt="SWITCH BOTÓN 3 SALIDAS" />
+          <p>ACCESORIO DE COMPRESOR SWITCH BOTÓN 3 SALIDAS</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="REGULADOR 5 SALIDAS" data-descripcion="REGULADOR 5 SALIDAS"
+          data-imagen="IMG/Compresores/REGULADOR5.jpg">
+          <img src="IMG/Compresores/REGULADOR5.jpg" alt="REGULADOR 5 SALIDAS" />
+          <p>ACCESORIO DE COMPRESOR REGULADOR 5 SALIDAS</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="REGULADOR 3 SALIDAS" data-descripcion="REGULADOR 3 SALIDAS"
+          data-imagen="IMG/Compresores/REGULADOR3.jpg">
+          <img src="IMG/Compresores/REGULADOR3.jpg" alt="REGULADOR 3 SALIDAS" />
+          <p>ACCESORIO DE COMPRESOR REGULADOR 3 SALIDAS</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+
+        <div class="item" data-nombre="FILTRO AIRE METAL 1/2" data-descripcion="FILTRO AIRE METAL 1/2"
+          data-imagen="IMG/Compresores/FILTRO_METAL.jpg">
+          <img src="IMG/Compresores/FILTRO_METAL.jpg" alt="FILTRO AIRE METAL 1/2" />
+          <p>ACCESORIO DE COMPRESOR FILTRO AIRE METAL 1/2</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="FILTRO AIRE PLÁSTICO 1/2" data-descripcion="FILTRO AIRE PLÁSTICO 1/2"
+          data-imagen="IMG/Compresores/FILTRO_PLASTICO.jpg">
+          <img src="IMG/Compresores/FILTRO_PLASTICO.jpg" alt="FILTRO AIRE PLÁSTICO 1/2" />
+          <p>ACCESORIO DE COMPRESOR FILTRO AIRE PLÁSTICO 1/2</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VISOR DE ACEITE 1/2 METAL" data-descripcion="VISOR DE ACEITE 1/2 METAL"
+          data-imagen="IMG/Compresores/VISOR_ACEITE.jpg">
+          <img src="IMG/Compresores/VISOR_ACEITE.jpg" alt="VISOR DE ACEITE 1/2 METAL" />
+          <p>ACCESORIO DE COMPRESOR VISOR DE ACEITE 1/2 METAL</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="RESET 15AMP" data-descripcion="RESET 15AMP"
+          data-imagen="IMG/Compresores/RESET15.jpg">
+          <img src="IMG/Compresores/RESET15.jpg" alt="RESET 15AMP" />
+          <p>ACCESORIO DE COMPRESOR RESET 15AMP</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+
+        <div class="item" data-nombre="RESET 20AMP" data-descripcion="RESET 20AMP"
+          data-imagen="IMG/Compresores/RESET20.jpg">
+          <img src="IMG/Compresores/RESET20.jpg" alt="RESET 20AMP" />
+          <p>ACCESORIO DE COMPRESOR RESET 20AMP</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="MEDIDOR DE ACEITE PLÁSTICO " data-descripcion="MEDIDOR DE ACEITE PLÁSTICO "
+          data-imagen="IMG/Compresores/MEDIDOR.jpg">
+          <img src="IMG/Compresores/MEDIDOR.jpg" alt="MEDIDOR DE ACEITE PLÁSTICO " />
+          <p>ACCESORIO DE COMPRESOR MEDIDOR DE ACEITE PLÁSTICO </p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VIELA 12X23X76MM" data-descripcion="VIELA 12X23X76MM"
+          data-imagen="IMG/Compresores/VIELA.jpg">
+          <img src="IMG/Compresores/VIELA.jpg" alt="VIELA 12X23X76MM" />
+          <p>ACCESORIO DE COMPRESOR VIELA 12X23X76MM </p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="SWITCH 30AMP SOLDADOR" data-descripcion="SWITCH 30AMP SOLDADOR"
+          data-imagen="IMG/Compresores/SWITCH30.jpg">
+          <img src="IMG/Compresores/SWITCH30.jpg" alt="SWITCH 30AMP SOLDADOR" />
+          <p>ACCESORIO DE COMPRESOR SWITCH 30AMP SOLDADOR</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CONECTOR MACHO SOLDADOR" data-descripcion="CONECTOR MACHO SOLDADOR"
+          data-imagen="IMG/Compresores/CONECTOR.jpg">
+          <img src="IMG/Compresores/CONECTOR.jpg" alt="CONECTOR MACHO SOLDADOR" />
+          <p>ACCESORIO DE COMPRESOR CONECTOR MACHO SOLDADOR</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CONECTOR HEMBRA SOLDADOR" data-descripcion="CONECTOR HEMBRA SOLDADOR"
+          data-imagen="IMG/Compresores/CONECTOR_HEMBRA.jpg">
+          <img src="IMG/Compresores/CONECTOR_HEMBRA.jpg" alt="CONECTOR HEMBRA SOLDADOR" />
+          <p>ACCESORIO DE COMPRESOR CONECTOR HEMBRA SOLDADOR</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CAPACITADOR 125UF" data-descripcion="CAPACITADOR 125UF"
+          data-imagen="IMG/Compresores/CAPACITADOR.jpg">
+          <img src="IMG/Compresores/CAPACITADOR.jpg" alt="CAPACITADOR 125UF" />
+          <p>ACCESORIO DE COMPRESOR CAPACITADOR 125UF</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="PISTON CON ANILLOS 47MM" data-descripcion="PISTON CON ANILLOS 47MM"
+          data-imagen="IMG/Compresores/PISTON.jpg">
+          <img src="IMG/Compresores/PISTON.jpg" alt="PISTON CON ANILLOS 47MM" />
+          <p>ACCESORIO DE COMPRESOR PISTON CON ANILLOS 47MM</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="SET DE ANILLOS 47MM" data-descripcion="SET DE ANILLOS 47MM"
+          data-imagen="IMG/Compresores/SET_ANILLOS.jpg">
+          <img src="IMG/Compresores/SET_ANILLOS.jpg" alt="SET DE ANILLOS 47MM" />
+          <p>ACCESORIO DE COMPRESOR SET DE ANILLOS 47MM</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="PISTON CON ANILLOS 48MM" data-descripcion="PISTON CON ANILLOS 48MM"
+          data-imagen="IMG/Compresores/PISTON_48.jpg">
+          <img src="IMG/Compresores/PISTON_48.jpg" alt="PISTON CON ANILLOS 48MM" />
+          <p>ACCESORIO DE COMPRESOR PISTON CON ANILLOS 48MM</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="SET DE ANILLOS 48MM" data-descripcion="SET DE ANILLOS 48MM"
+          data-imagen="IMG/Compresores/SET_ANILLOS48.jpg">
+          <img src="IMG/Compresores/SET_ANILLOS48.jpg" alt="SET DE ANILLOS 48MM" />
+          <p>ACCESORIO DE COMPRESOR SET DE ANILLOS 48MM</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VENTILADOR 14X135MM" data-descripcion="VENTILADOR 14X135MM"
+          data-imagen="IMG/Compresores/VENTILADOR14.jpg">
+          <img src="IMG/Compresores/VENTILADOR14.jpg" alt="VENTILADOR 14X135MM" />
+          <p>ACCESORIO DE COMPRESOR VENTILADOR 14X135MM</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VENTILADOR 13X150MM" data-descripcion="VENTILADOR 13X150MM"
+          data-imagen="IMG/Compresores/VENTILADOR13.jpg">
+          <img src="IMG/Compresores/VENTILADOR13.jpg" alt="VENTILADOR 13X150MM" />
+          <p>ACCESORIO DE COMPRESOR VENTILADOR 13X150MM</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="KIT EMPAQUES 25/50L" data-descripcion="KIT EMPAQUES 25/50L"
+          data-imagen="IMG/Compresores/KIT.jpg">
+          <img src="IMG/Compresores/KIT.jpg" alt="KIT EMPAQUES 25/50L" />
+          <p>ACCESORIO DE COMPRESOR KIT EMPAQUES 25/50L</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VÁLVULA CHECK U" data-descripcion="VÁLVULA CHECK U"
+          data-imagen="IMG/Compresores/VALVULA_U.jpg">
+          <img src="IMG/Compresores/VALVULA_U.jpg" alt="KIT EMPAQUES 25/50L" />
+          <p>ACCESORIO DE COMPRESOR VÁLVULA CHECK U</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VÁLVULA CHECK TIPO LENGUA" data-descripcion="VÁLVULA CHECK TIPO LENGUA"
+          data-imagen="IMG/Compresores/VALVULA_LENGUA.jpg">
+          <img src="IMG/Compresores/VALVULA_LENGUA.jpg" alt="VÁLVULA CHECK TIPO LENGUA" />
+          <p>ACCESORIO DE COMPRESOR VÁLVULA CHECK TIPO LENGUA</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VÁLVULA CHECK LARGA 11X57MM" data-descripcion="VÁLVULA CHECK LARGA 11X57MM"
+          data-imagen="IMG/Compresores/VALVULA_LARGA.jpg">
+          <img src="IMG/Compresores/VALVULA_LARGA.jpg" alt="VÁLVULA CHECK LARGA 11X57MM" />
+          <p>ACCESORIO DE COMPRESOR VÁLVULA CHECK LARGA 11X57MM</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VÁLVULA LAMINA LARGA 10X47" data-descripcion="VÁLVULA LAMINA LARGA 10X47"
+          data-imagen="IMG/Compresores/VALVULA_LARGA.jpg">
+          <img src="IMG/Compresores/VALVULA_LARGA.jpg" alt="VÁLVULA CHECK LARGA 11X57MM" />
+          <p>ACCESORIO DE COMPRESOR VÁLVULA LAMINA LARGA 10X47</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ANILLO PISTÓN EN SECO 48X68X0.8MM"
+          data-descripcion="ANILLO PISTÓN EN SECO 48X68X0.8MM" data-imagen="IMG/Compresores/ANILLO_SECO.jpg">
+          <img src="IMG/Compresores/ANILLO_SECO.jpg" alt="ANILLO PISTÓN EN SECO 48X68X0.8MM" />
+          <p>ACCESORIO DE COMPRESOR ANILLO PISTÓN EN SECO 48X68X0.8MM</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ANILLO PISTÓN EN SECO 56X74X1.0MM"
+          data-descripcion="ANILLO PISTÓN EN SECO 56X74X1.0MM" data-imagen="IMG/Compresores/ANILLO_PISTON_SECO.jpg">
+          <img src="IMG/Compresores/ANILLO_PISTON_SECO.jpg" alt="ANILLO PISTÓN EN SECO 56X74X1.0MM" />
+          <p>ACCESORIO DE COMPRESOR ANILLO PISTÓN EN SECO 56X74X1.0MM</p>
+          <button class="btn-agregar">Agregar al carrito 🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TAPADERA DE CARTER 25/50L" data-descripcion="TAPADERA DE CARTER 25/50L"
+          data-imagen="IMG/Compresores/TAPADERA.jpg">
+          <img src="IMG/Compresores/TAPADERA.jpg" alt="TAPADERA DE CARTER 25/50L" />
+          <p>ACCESORIO DE COMPRESOR TAPADERA DE CARTER 25/50L</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="MEMBRANA DE TAPADERA DE CÁRTER" data-descripcion="MEMBRANA DE TAPADERA DE CÁRTER"
+          data-imagen="IMG/Compresores/MEMBRANA.jpg">
+          <img src="IMG/Compresores/MEMBRANA.jpg" alt="TAPADERA DE CARTER 25/50L" />
+          <p>ACCESORIO DE COMPRESOR MEMBRANA DE TAPADERA DE CÁRTER</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="LLAVES T27" data-descripcion="LLAVES T27"
+          data-imagen="IMG/Compresores/LLAVES_T27.jpg">
+          <img src="IMG/Compresores/LLAVES_T27.jpg" alt="LLAVES T27" />
+          <p>ACCESORIO LLAVES T27</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="ESCAPE MS170/180" data-descripcion="ESCAPE MS170/180"
+          data-imagen="IMG/Compresores/ESCAPES.jpg">
+          <img src="IMG/Compresores/ESCAPES.jpg" alt="ESCAPE MS170/180" />
+          <p>ACCESORIO ESCAPE MS170/180</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TORNILLOS M5X18" data-descripcion="TONILLOS M5X18"
+          data-imagen="IMG/Compresores/TORNILLOS.jpg">
+          <img src="IMG/Compresores/TORNILLOS.jpg" alt="TORNILLOS M5X18" />
+          <p>ACCESORIO TORNILLOS M5X18</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+
+        <div class="item" data-nombre="TORNILLOS M4X12" data-descripcion="TONILLOS M4X12"
+          data-imagen="IMG/Compresores/TORNILLOS.jpg">
+          <img src="IMG/Compresores/TORNILLOS.jpg" alt="TORNILLOS M4X12" />
+          <p>ACCESORIO TORNILLOS M4X12</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TORNILLOS M4X25" data-descripcion="TONILLOS M4X25"
+          data-imagen="IMG/Compresores/TORNILLOS.jpg">
+          <img src="IMG/Compresores/TORNILLOS.jpg" alt="TORNILLOS M4X12" />
+          <p>ACCESORIO TORNILLOS M4X25</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TORNILLOS M5X20" data-descripcion="TONILLOS M5X20"
+          data-imagen="IMG/Compresores/TORNILLOS.jpg">
+          <img src="IMG/Compresores/TORNILLOS.jpg" alt="TORNILLOS M5X20" />
+          <p>ACCESORIO TORNILLOS M5X20</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TORNILLOS P6X19" data-descripcion="TONILLOS P6X19"
+          data-imagen="IMG/Compresores/TORNILLOS.jpg">
+          <img src="IMG/Compresores/TORNILLOS.jpg" alt="TORNILLOS P6X19" />
+          <p>ACCESORIO TORNILLOS P6X19</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+
+        <div class="item" data-nombre="BOMBITA DE PRESION GRANDE" data-descripcion="BOMBITA DE PRESION GRANDE"
+          data-imagen="IMG/Compresores/BOMBINA.jpg">
+          <img src="IMG/Compresores/BOMBINA.jpg" alt="BOMBITA DE PRESION GRANDE" />
+          <p>ACCESORIO BOMBITA DE PRESION GRANDE</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BOMBITA DE PRESION PEQUEÑA" data-descripcion="BOMBITA DE PRESION PEQUEÑA"
+          data-imagen="IMG/Compresores/BOMBINA.jpg">
+          <img src="IMG/Compresores/BOMBINA.jpg" alt="BOMBITA DE PRESION PEQUEÑA" />
+          <p>ACCESORIO BOMBITA DE PRESION PEQUEÑA</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TAPON DE AMORTIGUADOR MS170/180/250/390"
+          data-descripcion="TAPON DE AMORTIGUADOR MS170/180/250/390" data-imagen="IMG/Compresores/TAPON.jpg">
+          <img src="IMG/Compresores/TAPON.jpg" alt="TAPON DE AMORTIGUADOR MS170/180/250/390" />
+          <p>ACCESORIO TAPON DE AMORTIGUADOR MS170/180/250/390</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VARILLA DE SHOCK MS250" data-descripcion="VARILLA DE SHOCK MS250"
+          data-imagen="IMG/Compresores/VARILLA.jpg">
+          <img src="IMG/Compresores/VARILLA.jpg" alt="VARILLA DE SHOCK MS250" />
+          <p>ACCESORIO VARILLA DE SHOCK MS250</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="VARILLA DE ACELERADOR MS250" data-descripcion="VARILLA DE ACELERADOR MS250"
+          data-imagen="IMG/Compresores/VARILLA_ACELERADOR.jpg">
+          <img src="IMG/Compresores/VARILLA_ACELERADOR.jpg" alt="VARILLA DE ACELERADOR MS250" />
+          <p>ACCESORIO VARILLA DE ACELERADOR MS250</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TORNILLOS D5X24" data-descripcion="TONILLOS D5X24"
+          data-imagen="IMG/Compresores/TORNILLOS.jpg">
+          <img src="IMG/Compresores/TORNILLOS.jpg" alt="TORNILLOS D5X24" />
+          <p>ACCESORIO TORNILLOS D5X24</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="TORNILLOS D5X16" data-descripcion="TONILLOS D5X16"
+          data-imagen="IMG/Compresores/TORNILLOS.jpg">
+          <img src="IMG/Compresores/TORNILLOS.jpg" alt="TORNILLOS D5X16" />
+          <p>ACCESORIO TORNILLOS D5X16</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="COPA DE FRENO MS250" data-descripcion="COPA DE FRENO MS250"
+          data-imagen="IMG/Compresores/COPA.jpg">
+          <img src="IMG/Compresores/COPA.jpg" alt="COPA DE FRENO MS250" />
+          <p>ACCESORIO COPA DE FRENO MS250</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="MANIFULD MS361" data-descripcion="MANIFULD MS361"
+          data-imagen="IMG/Compresores/MANIFULD.jpg">
+          <img src="IMG/Compresores/MANIFULD.jpg" alt="MANIFULD MS361" />
+          <p>ACCESORIO MANIFULD MS361</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="CUÑA VOLANTE MS660" data-descripcion="CUÑA VOLANTE MS660"
+          data-imagen="IMG/Compresores/CUÑA.jpg">
+          <img src="IMG/Compresores/CUÑA.jpg" alt="CUÑA VOLANTE MS660" />
+          <p>ACCESORIO CUÑA VOLANTE MS660</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="KIT DE EMPAQUES MS660" data-descripcion="KIT DE EMPAQUES MS660"
+          data-imagen="IMG/Compresores/KIT_MS660.jpg">
+          <img src="IMG/Compresores/KIT_MS660.jpg" alt="KIT DE EMPAQUES MS660" />
+          <p>ACCESORIO KIT DE EMPAQUES MS660</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="KIT DE EMPAQUES MS660" data-descripcion="KIT DE EMPAQUES MS660"
+          data-imagen="IMG/Compresores/KIT_MS660.jpg">
+          <img src="IMG/Compresores/KIT_MS660.jpg" alt="KIT DE EMPAQUES MS660" />
+          <p>ACCESORIO KIT DE EMPAQUES MS660</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="FILTRO DE AIRE MS660" data-descripcion="FILTRO DE AIRE MS660"
+          data-imagen="IMG/Compresores/FILTRO_AIRE.jpg">
+          <img src="IMG/Compresores/FILTRO_AIRE.jpg" alt="FILTRO DE AIRE MS660" />
+          <p>ACCESORIO FILTRO DE AIRE MS660</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="KIT DE TENSOR DE CADENA MS660" data-descripcion="KIT DE TENSOR DE CADENA MS660"
+          data-imagen="IMG/Compresores/TENSOR.jpg">
+          <img src="IMG/Compresores/TENSOR.jpg" alt="KIT DE TENSOR DE CADENA MS660" />
+          <p>ACCESORIO KIT DE TENSOR DE CADENA MS660</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="MOTOR COMPLETO 051" data-descripcion="MOTOR COMPLETO 051"
+          data-imagen="IMG/Compresores/MOTOR.jpg">
+          <img src="IMG/Compresores/MOTOR.jpg" alt="MOTOR COMPLETO 051" />
+          <p>MOTOR COMPLETO 051</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BALERO 15X35X13 MS660" data-descripcion="BALERO 15X35X13 MS660"
+          data-imagen="IMG/Compresores/BALEROS.jpg">
+          <img src="IMG/Compresores/BALEROS.jpg" alt="BALERO 15X35X13 MS660" />
+          <p>ACCESORIO BALERO 15X35X13 MS660</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="BALERO 15X38X11 MS391" data-descripcion="BALERO 15X38X11 MS391"
+          data-imagen="IMG/Compresores/BALEROS.jpg">
+          <img src="IMG/Compresores/BALEROS.jpg" alt="BALERO 15X38X11 MS391" />
+          <p>ACCESORIO BALERO 15X38X11 MS391</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="KIT DE BALERO Y SELLOS MS660" data-descripcion="KIT DE BALERO Y SELLOS MS660"
+          data-imagen="IMG/Compresores/BALEROS_SELLOS.jpg">
+          <img src="IMG/Compresores/BALEROS_SELLOS.jpg" alt="KIT DE BALERO Y SELLOS MS660" />
+          <p>ACCESORIO KIT DE BALERO Y SELLOS MS660</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+        <div class="item" data-nombre="MANGUERA DE VACIO MS390" data-descripcion="MANGUERA DE VACIO MS390"
+          data-imagen="IMG/Compresores/MANGUERA.jpg">
+          <img src="IMG/Compresores/MANGUERA.jpg" alt="MANGERA DE VACIO MS390" />
+          <p>ACCESORIO MANGUERA DE VACIO MS390</p>
+          <button class="btn-agregar">Agregar al carrito🛒</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- 🔹 Notificación -->
+  <div id="notificacion" class="notificacion">Producto agregado con éxito ✅</div>
+
+
+  <!-- 🔹 Footer -->
+
+  <footer id="contacto">
+  <p>© 2025 IGA - Venta de Repuestos Estacionarios</p>
+  
+  <p>
+    📍 <a href="https://www.google.com/maps/place/13%C2%B029'25.6%22N+88%C2%B010'09.3%22W" 
+          target="_blank" 
+          rel="noopener noreferrer">
+          Ver ubicación
+        </a>
+  </p>
+
+  <p>
+    💬 <a href="https://wa.me/50374707835" 
+          target="_blank" 
+          rel="noopener noreferrer">
+          Contactar por WhatsApp
+        </a>
+  </p>
+</footer>
+
+  <script src="javascript.js"></script>
+  <script>
+    // Ocultar productos deshabilitados
+    const estados = JSON.parse(localStorage.getItem("estadosProductos")) || {};
+    document.querySelectorAll(".item").forEach((item) => {
+      const nombre = item.dataset.nombre;
+      if (estados[nombre] === false) {
+        item.style.display = "none";
+      }
+    });
+  </script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const productos = [];
+    document.querySelectorAll(".item").forEach((item) => {
+      productos.push({
+        nombre: item.dataset.nombre,
+        descripcion: item.dataset.descripcion,
+        imagen: item.dataset.imagen,
+        marca: item.dataset.marca || "General"
+      });
+    });
+    localStorage.setItem("productos", JSON.stringify(productos));
+  });
+</script>
+
+
+</body>
+</html>

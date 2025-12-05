@@ -1,0 +1,570 @@
+/* =====================================================
+   🔹 RESET GLOBAL Y ESTILOS GENERALES
+   ===================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(114, 114, 114);     /*  COLOR DE LA PARTE TRASERA DE LA PAGINA*/
+  color: black;
+  line-height: 1.6;
+}
+
+/* =====================================================
+   🔸 HEADER PRINCIPAL
+   ===================================================== */
+header {
+  background: linear-gradient(to right, orange, rgb(157, 151, 141));
+
+  color: white;  /*============== COLOR DEL NOMBRE DEL NEGOCIO =====*/
+  
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 span {
+  display: block;
+  font-size: 29px;
+}
+
+header img {
+  width: 90px;
+  height: 120px;
+  padding: 2px;
+  border-radius: 10%;
+  object-fit: contain;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-container h1 {
+  margin-left: 10px;
+}
+
+/* =====================================================
+   🔸 MENÚ DE NAVEGACIÓN
+   ===================================================== */
+nav a {
+  margin-left: 15px;
+  padding: 8px 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  background: linear-gradient(45deg, orange, #ff8533);
+  border-radius: 20px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+nav a:hover {
+  background: linear-gradient(45deg, #ff8533, orange);
+  color: black;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transform: scale(1.05);
+}
+
+/* =====================================================
+   🔸 BUSCADOR
+   ===================================================== */
+.busqueda {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.busqueda input,
+.busqueda select {
+  padding: 8px 12px;
+  border: 2px solid orange;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+#btnBuscar {
+  padding: 8px 15px;
+  background: linear-gradient(45deg, orange, #ff8533);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+#btnBuscar:hover {
+  background: linear-gradient(45deg, #ff8533, orange);
+  color: black;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* =====================================================
+   🔸 SECCIÓN INFORMACIÓN
+   ===================================================== */
+.info {
+  padding: 40px 20px;
+  background: #fcf3d4;  /*========== FONDO DE EL CONTENEDOR DE QUE SOMOS VISION Y VISION ======*/
+  text-align: center;
+}
+
+.info h2 {
+  color: #ff6600;
+  margin-bottom: 10px;
+}
+
+.info p {
+  max-width: 800px;
+  margin: 0 auto 20px;
+}
+
+/* =====================================================
+   🔸 PRODUCTOS
+   ===================================================== */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    color: #ff6600;
+    text-shadow: 0 0 5px rgba(255, 102, 0, 0.7);
+  }
+  50% {
+    color: #ff8533;
+    text-shadow: 0 0 15px rgba(255, 102, 0, 1);
+  }
+}
+
+.productos {
+  padding: 40px 20px;
+  background: #fbeab2;    /* =============== FONDO DE EL CONTENEDOR DE LOS PRODUCTOS ========*/
+  animation: fadeInUp 1.2s ease-in-out;
+}
+
+.productos h2 {
+  text-align: center;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.marca {
+  margin-bottom: 30px;
+}
+
+.marca h3 {
+  margin-bottom: 10px;
+  animation: pulse 2s infinite;
+}
+
+.items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.item {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.item img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.item p {
+  font-size: 14px;
+}
+
+/* =====================================================
+   🔸 BOTONES GENERALES
+   ===================================================== */
+.btn-agregar {
+  display: inline-block;
+  background: linear-gradient(45deg, #ff6600, #ff9933);
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.boton-agregar:hover {
+  background: linear-gradient(45deg, #ff9933, #ff6600);
+  color: black;
+  transform: scale(1.05);
+}
+
+/* =====================================================
+   🔸 CARRITO
+   ===================================================== */
+#carrito {
+  background: white;
+  border: 2px solid orange;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 500px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+#carrito h3 {
+  text-align: center;
+  color: #ff6600;
+  margin-bottom: 15px;
+}
+
+.carrito-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff7e6;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.boton-eliminar {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.boton-eliminar:hover {
+  background: darkred;
+}
+
+/* Botón Finalizar pedido vía WhatsApp */
+#finalizar {
+  display: block;
+  margin: 15px auto 0;
+  background: #1dd962;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-align: center;
+}
+
+#finalizar:hover {
+  background: #1ebe5b;
+  transform: scale(1.05);
+}
+
+/* =====================================================
+   🔸 NOTIFICACIÓN EMERGENTE
+   ===================================================== */
+.notificacion {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: none;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  z-index: 9999;
+}
+
+/* =====================================================
+   🔸 AJUSTES Y BOTONES ADMIN
+   ===================================================== */
+.ajustes-btn {
+  background: linear-gradient(45deg, #333, #666);
+  color: white;
+  font-weight: bold;
+  border-radius: 20px;
+  padding: 8px 15px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.ajustes-btn:hover {
+  background: linear-gradient(45deg, #555, #222);
+  color: #ffcc66;
+  transform: scale(1.05);
+}
+
+/* =====================================================
+   🔐 ESTILOS LOGIN PAGE
+   ===================================================== */
+body.login-page {
+  background: linear-gradient(135deg, #1e1e1e, #3c3c3c);
+  font-family: 'Poppins', sans-serif;
+  color: #0f0f0f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.login-container {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+.login-container h2 {
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: #ffcc66;
+  letter-spacing: 1px;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-container input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  color: rgb(0, 0, 0);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.login-container input::placeholder {
+  color: #ccc;
+}
+
+.login-container input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 8px #ffcc66;
+}
+
+.login-container button {
+  background: linear-gradient(45deg, #ffcc66, #ff9900);
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #222;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-container button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(255, 204, 102, 0.5);
+}
+
+/* 🔸 Enlace "Olvidaste tu contraseña" */
+.forgot {
+  margin-top: 20px;
+  color: #000000;
+  font-size: 0.95rem;
+}
+
+.forgot a {
+  color: #ffcc66;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.forgot a:hover {
+  text-decoration: underline;
+}
+
+/* 🔹 Mensaje de alerta o éxito */
+.message {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #ffcc66;
+  font-weight: bold;
+  text-shadow: 0 0 3px #000;
+}
+
+
+
+/* 🔹 Ocultar elementos dinámicos */
+.hidden {
+  display: none;
+}
+
+
+/* 🔹 Footer */
+footer {
+  background: orange;
+  color: black;
+  text-align: center;
+  padding: 15px;
+  font-size: 15px;
+}
+
+footer a {
+  color: #004aad;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #002b6b;
+  text-decoration: underline;
+}
+
+
+/* 🔹 Botón volver a la tienda */
+.btn-volver {
+  display: inline-block;
+  background-color: #2e7d32;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.btn-volver:hover {
+  background-color: #1b5e20;
+  transform: scale(1.05);
+}
+
+/* 🔹 Contenedor del botón en login */
+.volver-tienda {
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* 🔹 En admin: agrupar botones */
+.header-buttons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* 🔹 Botón cerrar sesión (ya estilizado si quieres mejorarlo) */
+.logout {
+  background-color: #c62828;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.logout:hover {
+  background-color: #b71c1c;
+  transform: scale(1.05);
+}
+
+
+/* ==============================
+   🔹 ESTILOS RESPONSIVE - LOGIN
+   ============================== */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 1024px) {
+  .login-container {
+    width: 70%;
+    padding: 30px;
+  }
+
+  .login-container h2 {
+    font-size: 1.8rem;
+  }
+
+  input,
+  button {
+    font-size: 1rem;
+  }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+  body {
+    padding: 20px;
+  }
+
+  .login-container {
+    width: 100%;
+    padding: 20px;
+    box-shadow: none;
+    border-radius: 8px;
+  }
+
+  .login-container h2 {
+    font-size: 1.6rem;
+  }
+
+  input,
+  button {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  .forgot {
+    font-size: 0.9rem;
+  }
+
+  .reset-container h3 {
+    font-size: 1.2rem;
+  }
+
+  /* Botón volver */
+  .back-btn {
+    font-size: 0.9rem;
+    padding: 8px 14px;
+  }
+}

@@ -1,0 +1,358 @@
+/* --- Estilos generales --- */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.admin-container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Encabezado --- */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #3498db;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+}
+
+.admin-header h1 {
+  font-size: 1.8rem;
+  color: #2c3e50;
+}
+
+.logout {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.logout:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}
+
+/* --- Caja de búsqueda --- */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.search-box input:focus {
+  border-color: #3498db;
+}
+
+.search-box button {
+  padding: 12px 18px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.search-box button:hover {
+  background: #2980b9;
+  transform: scale(1.05);
+}
+
+/* --- Resultados de búsqueda --- */
+.search-result {
+  display: grid;
+  gap: 20px;
+}
+
+.admin-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Imagen del producto */
+.admin-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+}
+
+/* --- Información del producto --- */
+.admin-item .info {
+  flex: 1;
+}
+
+.edit-name, .edit-desc {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease;
+}
+
+.edit-name:focus, .edit-desc:focus {
+  border-color: #3498db;
+}
+
+.edit-desc {
+  min-height: 70px;
+  resize: vertical;
+}
+
+.info p {
+  margin: 5px 0;
+}
+
+/* --- Botones de acción --- */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.actions button {
+  flex: 1;
+  min-width: 120px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.actions button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.saveBtn {
+  background: #2ecc71;
+}
+
+.toggleBtn {
+  background: #f39c12;
+}
+
+/* --- Mensajes --- */
+.message {
+  background: #f1c40f;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+}
+
+/* --- Notificación flotante --- */
+.notification {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #2ecc71;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  animation: fadeInOut 2s forwards;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(15px); }
+  20% { opacity: 1; transform: translateY(0); }
+  80% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(15px); }
+}
+
+/* --- Adaptable (responsive) --- */
+@media (max-width: 700px) {
+  .admin-item {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .admin-item img {
+    width: 100%;
+    height: auto;
+  }
+
+  .actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .actions button {
+    width: 100%;
+  }
+}
+
+
+/* 🔹 Botón volver a la tienda */
+.btn-volver {
+  display: inline-block;
+  background-color: #2e7d32;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.btn-volver:hover {
+  background-color: #1b5e20;
+  transform: scale(1.05);
+}
+
+/* 🔹 Contenedor del botón en login */
+.volver-tienda {
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* 🔹 En admin: agrupar botones */
+.header-buttons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* 🔹 Botón cerrar sesión (ya estilizado si quieres mejorarlo) */
+.logout {
+  background-color: #c62828;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.logout:hover {
+  background-color: #b71c1c;
+  transform: scale(1.05);
+}
+
+
+/* ==============================
+   🔹 ESTILOS RESPONSIVE - ADMIN
+   ============================== */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .admin-container {
+    padding: 20px;
+  }
+
+  .admin-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .admin-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .search-box {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #searchInput {
+    width: 100%;
+  }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+  .admin-container {
+    padding: 10px;
+  }
+
+  .admin-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .logout,
+  .back-btn {
+    font-size: 0.9rem;
+    padding: 8px 14px;
+    width: 100%;
+  }
+
+  .search-box {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #searchInput,
+  #searchBtn {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  .search-result .admin-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .search-result img {
+    width: 100%;
+    height: auto;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+}

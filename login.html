@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión - IGA Repuestos</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="auth.js"></script>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Inicio de Sesión</h2>
+
+    <form id="loginForm">
+      <input type="text" id="username" placeholder="Nombre de usuario" required>
+      <input type="email" id="email" placeholder="Correo electrónico" required>
+      <input type="password" id="password" placeholder="Contraseña" required>
+      <button type="submit">Iniciar Sesión</button>
+    </form>
+
+
+    <div id="message" class="message"></div>
+
+    <div class="reset-container hidden">
+      <h3>Recuperar contraseña</h3>
+      <form id="resetForm">
+        <input type="email" id="resetEmail" placeholder="Tu correo electrónico" required>
+        <button type="submit">Enviar enlace</button>
+      </form>
+    </div>
+
+    <!-- 🔹 Botón para volver a la tienda -->
+    <div class="volver-tienda">
+      <a href="index.html" class="btn-volver">Volver a la tienda</a>
+    </div>
+  </div>
+</body>
+</html>

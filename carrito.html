@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Carrito</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 🔹 Header con los dos botones -->
+  <header>
+    <h1>Tu carrito 🛒</h1>
+    <nav>
+      <a href="index.html">Volver a tienda</a>
+      <button id="finalizar" class="btn-finalizar">Finalizar pedido vía WhatsApp</button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="lista-carrito" class="contenedor"></div>
+  </main>
+
+  <script>
+    const lista = document.getElementById("lista-carrito");
+    const finalizar = document.getElementById("finalizar");
+    const carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+    function mostrarCarrito() {
+      lista.innerHTML = "";
+
+      if (carrito.length === 0) {
+        lista.innerHTML = "<p>Tu carrito está vacío 🛒</p>";
+        return;
+      }
+
+      carrito.forEach((p, i) => {
+        const div = document.createElement("div");
+        div.classList.add("item");
+        div.innerHTML = `
+          <img src="${p.imagen}" alt="${p.nombre}">
+          <h3>${p.nombre}</h3>
+          <p>${p.descripcion}</p>
+          <input type="number" min="1" value="${p.cantidad}" data-index="${i}" class="cantidad">
+          <button class="eliminar" data-index="${i}">Eliminar</button>
+        `;
+        lista.appendChild(div);
+      });
+
+      document.querySelectorAll(".eliminar").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          const i = e.target.dataset.index;
+          carrito.splice(i, 1);
+          localStorage.setItem("carrito", JSON.stringify(carrito));
+          mostrarCarrito();
+        });
+      });
+
+      document.querySelectorAll(".cantidad").forEach((input) => {
+        input.addEventListener("change", (e) => {
+          const i = e.target.dataset.index;
+          carrito[i].cantidad = parseInt(e.target.value);
+          localStorage.setItem("carrito", JSON.stringify(carrito));
+        });
+      });
+    }
+
+    mostrarCarrito();
+
+    // Envío del pedido por WhatsApp
+    finalizar.addEventListener("click", () => {
+      if (carrito.length === 0) {
+        alert("Tu carrito está vacío.");
+        return;
+      }
+
+      const numeroVendedor = "50374707835";                                  //NUMERO DEL DUEÑO
+      let mensaje = "Hola, quiero hacer el siguiente pedido:%0A%0A";
+      carrito.forEach((p) => {
+        mensaje += `• ${p.nombre} (x${p.cantidad})%0A`;
+      });
+
+      const url = `https://wa.me/${numeroVendedor}?text=${mensaje}`;
+      window.open(url, "_blank");
+    });
+  </script>
+</body>
+</html>
